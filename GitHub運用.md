@@ -1,5 +1,1 @@
-## Issue
-
-## Pull request
-
 ## Label
