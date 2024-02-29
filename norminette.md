@@ -1,5 +1,6 @@
 ### Style
 [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)に原則として準拠。
+コメント、エラーメッセージ、コミットメッセージは日本語で記述
 
 ### 例外
 - 拡張子は*.cpp, *.hppで統一
