@@ -1,8 +1,15 @@
 ### class
 ```mermaid
 classDiagram
+  IOTaskManager --* Accept
+  IOTaskManager --* ReadRequest
+  IOTaskManager --* WriteResponse
+  Accept --|> IOTask
+  ReadRequest --|> IOTask
+  WriteResponse --|> IOTask
+  ReadRequest ..> RequestParser
   class IOTaskManager {
-    -tasks: vector<IOTask>
+    -vector<IOTask> tasks_
     +Add()
     +Remove()
   }
@@ -16,5 +23,10 @@ classDiagram
   class WriteResponse {
   }
   class RequestParser {
+    +ParseRequest(str row_request) HTTPRequest **
+  }
+  class HTTPRequest {
+  }
+  class HTTPResponse {
   }
 ```
